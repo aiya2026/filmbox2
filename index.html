@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FILMBOX</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/favicon2.jpg" type="image/x-icon">
+</head>
+<body>
+    <header class="container">
+        <div class="logo">
+        <img src="images/favicon2.jpg" alt="Logo">
+        <h1>FILMBOX</h1>
+    </div>
+        <span class="logo"></span>
+    <nav>
+        <ul>
+            <li class="active">
+    <a href="#" onclick="document.getElementById('movies').scrollIntoView({behavior:'smooth'})">
+        Trending
+    </a>
+</li>
+            <li>
+    <a href="#" onclick="document.getElementById('movies').scrollIntoView({behavior:'smooth'})">
+        Top Rated
+    </a>
+</li>
+            <li>
+    <a href="#" onclick="document.getElementById('movies').scrollIntoView({behavior:'smooth'})">
+        Lists
+    </a>
+</li>
+            <h1></h1>
+        <input
+        type="text"
+        placeholder="Search films..."
+        class="search">
+    </ul>
+    </nav>
+    </header>
+    <section class="hero">
+    <div class="hero-content">
+        <p class="featured">↗ FEATURED FILM</p>
+
+        <h1>The Brutalist</h1>
+
+        <div class="details">
+            <span>2024</span>
+            <span>Brady Corbet</span>
+            <span>215 min</span>
+        </div>
+
+        <p class="description">
+            An epic chronicle of a Hungarian-Jewish architect
+            who survives the Holocaust and emigrates to America,
+            where he struggles to reconcile his past with his ambitions.
+        </p>
+
+        <div class="rating">
+            ⭐ 4.6 / 5.0
+            <span class="reviews">48.3k reviews</span>
+        </div>
+
+   <p class="rate-title">Rate this film</p>
+
+<div class="rating-stars">
+    <span class="star" onclick="rate(1)">★</span>
+    <span class="star" onclick="rate(2)">★</span>
+    <span class="star" onclick="rate(3)">★</span>
+    <span class="star" onclick="rate(4)">★</span>
+    <span class="star" onclick="rate(5)">★</span>
+</div>
+<div class="genres">
+    <button class="genre active" onclick="showGenre('all', this)">ALL</button>
+    <button class="genre" onclick="showGenre('drama', this)">DRAMA</button>
+    <button class="genre" onclick="showGenre('thriller', this)">THRILLER</button>
+    <button class="genre" onclick="showGenre('horror', this)">HORROR</button>
+    <button class="genre" onclick="showGenre('comedy', this)">COMEDY</button>
+    <button class="genre" onclick="showGenre('romance', this)">ROMANCE</button>
+    <button class="genre" onclick="showGenre('history', this)">HISTORY</button>
+</div>
+
+<div id="movies-container"></div>
+<section id="movies" class="movies-section"></section>
+    <h2 id="genre-title">Now Showing</h2>
+   <div class="movies-grid">
+
+        <div class="movie-card comedy">
+            <img src="images/toy story.webp">
+            <h3>Toy Story 5</h3>
+            <p class="rating">
+            ⭐ 3.8
+            <span class="reviews">(12.5k reviews)</span>
+            </p>
+            <p class="details">
+             2026 • 1h 40m
+            </p>
+            <p class="director">
+            Pixar Animation Studios
+</p>
+        </div>
+
+        <div class="movie-card horror">
+            <img src="images/backrooms (1).jpg">
+            <h3>Backrooms</h3>
+             <p class="rating">
+            ⭐ 3.4
+             <span class="reviews">(4.5k reviews)</span>
+            </p>
+            <p class="details">
+             2026 • 1h 52m
+            </p>
+            <p class="director">
+             Kane Parsons
+        </div>
+
+        <div class="movie-card thriller">
+            <img src="images/obsession2026.webp">
+            <h3>Obsessions</h3>
+            <p class="rating">
+            ⭐ 4.1
+             <span class="reviews">(2.5k reviews)</span>
+            </p>
+            <p class="details">
+             2026 • 1h 48m
+            </p>
+            <p class="director">
+             Zane Foyle
+        </div>
+
+        <div class="movie-card history">
+            <img src="images/michael.jpg">
+            <h3>Michael Jackson</h3>
+            <p class="rating">
+            ⭐ 3.6
+             <span class="reviews">(13k reviews)</span>
+            </p>
+            <p class="details">
+             2026 • 2h 30m
+            </p>
+            <p class="director">
+             Antoine Fuqua
+        </div>
+
+        <div class="movie-card comedy">
+            <img src="images/hoppers.jpeg">
+            <h3>Hoppers</h3>
+            <p class="rating">
+            ⭐ 3.7
+             <span class="reviews">(26k reviews)</span>
+            </p>
+            <p class="details">
+             2026 • 1h 45m
+            </p>
+            <p class="director">
+             Pixar Animation Studios
+        </div>
+
+        <div class="movie-card drama">
+            <img src="images/hail.webp">
+            <h3>Hail Mary</h3>
+            <p class="rating">
+            ⭐ 4.3
+             <span class="reviews">(2.8k reviews)</span>
+            </p>
+            <p class="details">
+             2026 • 2h 36m
+            </p>
+            <p class="director">
+             Chris Miller, Phil Lord
+        </div>
+
+        <div class="movie-card thriller">
+            <img src="images/disclosure.webp">
+            <h3>Disclosure Day</h3>
+            <p class="rating">
+            ⭐ 3.2
+             <span class="reviews">(1.3k reviews)</span>
+            </p>
+            <p class="details">
+             2026 • 2h 25m
+            </p>
+            <p class="director">
+             Steven Spielberg
+        </div>
+
+        <div class="movie-card horror">
+            <img src="images/scary.webp">
+            <h3>Scary Movie</h3>
+            <p class="rating">
+            ⭐ 2.4
+             <span class="reviews">(5.3k reviews)</span>
+            </p>
+            <p class="details">
+             2026 • 1h 36m
+            </p>
+            <p class="director">
+             Michael Tiddes
+        </div>
+        <div class="top-rated">
+
+    <h2>Top Rated</h2>
+
+    <div class="top-movie">
+        <img src="images/hail.webp" alt="Hail Mary">
+        <div class="movie-details">
+            <h4>Hail Mary</h4>
+            <span class="score">⭐4.3</span>
+            <p class="top-details">
+            2026 • Chris Miller, Phil Lord
+            </p>
+            <div class="rating-stars">
+                <span onclick="rateMovie(this,1)">★</span>
+                <span onclick="rateMovie(this,2)">★</span>
+                <span onclick="rateMovie(this,3)">★</span>
+                <span onclick="rateMovie(this,4)">★</span>
+                <span onclick="rateMovie(this,5)">★</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="top-movie">
+        <img src="images/obsession2026.webp" alt="Obsession">
+        <div class="movie-details">
+            <h4>Obsession</h4>
+            <span class="score">⭐4.1</span>
+            <p class="top-details">
+            2026 • Zane Foyle
+            </p>
+            <div class="rating-stars">
+                <span onclick="rateMovie(this,1)">★</span>
+                <span onclick="rateMovie(this,2)">★</span>
+                <span onclick="rateMovie(this,3)">★</span>
+                <span onclick="rateMovie(this,4)">★</span>
+                <span onclick="rateMovie(this,5)">★</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="top-movie">
+        <img src="images/toy story.webp" alt="Toy Story 5">
+        <div class="movie-details">
+            <h4>Toy Story 5</h4>
+            <span class="score">⭐3.8</span>
+            <p class="top-details">
+            2026 • Pixar Animation Studios
+            </p>
+            <div class="rating-stars">
+                <span onclick="rateMovie(this,1)">★</span>
+                <span onclick="rateMovie(this,2)">★</span>
+                <span onclick="rateMovie(this,3)">★</span>
+                <span onclick="rateMovie(this,4)">★</span>
+                <span onclick="rateMovie(this,5)">★</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="top-movie">
+        <img src="images/hoppers.jpeg" alt="Hoppers">
+        <div class="movie-details">
+            <h4>Hoppers</h4>
+            <span class="score">⭐3.7</span>
+            <p class="top-details">
+            2026 • Pixar Animation Studios
+            </p>
+            <div class="rating-stars">
+                <span onclick="rateMovie(this,1)">★</span>
+                <span onclick="rateMovie(this,2)">★</span>
+                <span onclick="rateMovie(this,3)">★</span>
+                <span onclick="rateMovie(this,4)">★</span>
+                <span onclick="rateMovie(this,5)">★</span>
+            </div>
+    </div>
+</section>
+<script>
+function rate(rating){
+
+    let stars = document.querySelectorAll(".star");
+
+    stars.forEach((star,index)=>{
+
+        if(index < rating){
+            star.style.color = "#f4c542";
+        }else{
+            star.style.color = "#555";
+        }
+
+    });
+
+}
+
+function rateMovie(star, rating){
+
+    const stars = star.parentElement.children;
+
+    for(let i = 0; i < stars.length; i++){
+
+        if(i < rating){
+            stars[i].style.color = "#f4c542";
+        }else{
+            stars[i].style.color = "#555";
+        }
+
+    }
+
+}
+function showGenre(genre, button) {
+
+    const title = document.getElementById("genre-title");
+
+    if (genre === "all") {
+        title.textContent = "Now Showing";
+    } else {
+        title.textContent =
+            genre.charAt(0).toUpperCase() + genre.slice(1);
+    }
+
+    document.querySelectorAll(".genre").forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    const movies = document.querySelectorAll(".movie-card");
+
+    movies.forEach(movie => {
+
+        if (
+            genre === "all" ||
+            movie.classList.contains(genre)
+        ) {
+            movie.style.display = "block";
+        } else {
+            movie.style.display = "none";
+        }
+
+    });
+
+}
+
+</script>
+
+</body>
+
+</html>
